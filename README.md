@@ -1,3 +1,4 @@
+This project is my implementation and study of GPT-2 based on the NanoGPT educational series by Andrej Karpathy. I followed the concepts and portions of the implementation to understand transformer architectures, distributed training, and language model development. I have modified and experimented with the code as part of my learning process.
 
 # GPT-2 From Scratch
 
